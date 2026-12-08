@@ -48,3 +48,10 @@ jobs:
 
       - name: Test
         run: npm test
+              - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: Free-Fire-Tournament-APK
+          path: |
+            **/build/outputs/apk/**/*.apk
+          if-no-files-found: error
